@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:brewing",
+	"input": {
+		"item": "alkogol:base_mash"
+	},
+	"output": {
+		"id": "alkogol:whiskey"
+	},
+	"reagent": {
+		"item": "minecraft:wheat_seeds"
+	}
+}

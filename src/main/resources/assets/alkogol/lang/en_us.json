@@ -2,5 +2,9 @@
 	"item.alkogol.base_mash": "Braga",
 	"item.alkogol.beer": "Beer",
 	"item.alkogol.wine": "Wine",
-	"item.alkogol.vodka": "Vodka"
+	"item.alkogol.vodka": "Vodka",
+	"item.alkogol.cider": "Cider",
+	"item.alkogol.mead": "Mead",
+	"item.alkogol.rum": "Rum",
+	"item.alkogol.whiskey": "Whiskey"
 }

@@ -1,6 +1,6 @@
 # Alkogol
 
-Fabric mod for Minecraft 26.3 that adds four drinkable items to a vanilla brewing stand.
+Fabric mod for Minecraft 26.3 that adds eight drinkable items to a vanilla brewing stand.
 
 ## Drinks
 
@@ -10,6 +10,10 @@ Fabric mod for Minecraft 26.3 that adds four drinkable items to a vanilla brewin
 | Beer | 3 | Nausea I for 8 seconds |
 | Wine | 2 | Nausea I for 12 seconds; Weakness I for 15 seconds |
 | Vodka | 0 | Nausea I for 20 seconds; Slowness I for 20 seconds; Blindness for 3 seconds |
+| Cider | 2 | Nausea I for 5 seconds |
+| Mead | 2 | Nausea I for 6 seconds |
+| Rum | 0 | Nausea I for 12 seconds; Slowness I for 8 seconds |
+| Whiskey | 0 | Nausea I for 16 seconds; Weakness I for 10 seconds |
 
 Every drink returns an empty glass bottle.
 
@@ -21,6 +25,10 @@ Every drink returns an empty glass bottle.
 | Braga | Wheat | Beer |
 | Braga | Potato | Vodka |
 | Braga | Sweet berries | Wine |
+| Braga | Apple | Cider |
+| Water bottle | Honey bottle | Mead |
+| Braga | Sugar | Rum |
+| Braga | Wheat seeds | Whiskey |
 
 ## Requirements
 
@@ -43,3 +51,7 @@ The mod JAR is created in `build/libs/`.
 - `alkogol:beer`
 - `alkogol:wine`
 - `alkogol:vodka`
+- `alkogol:cider`
+- `alkogol:mead`
+- `alkogol:rum`
+- `alkogol:whiskey`

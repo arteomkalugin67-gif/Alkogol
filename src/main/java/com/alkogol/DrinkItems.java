@@ -32,6 +32,20 @@ public final class DrinkItems {
 		new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20 * 20, 0),
 		new MobEffectInstance(MobEffects.BLINDNESS, 3 * 20, 0)
 	));
+	public static final Item CIDER = register("cider", 2, List.of(
+		new MobEffectInstance(MobEffects.NAUSEA, 5 * 20, 0)
+	));
+	public static final Item MEAD = register("mead", 2, List.of(
+		new MobEffectInstance(MobEffects.NAUSEA, 6 * 20, 0)
+	));
+	public static final Item RUM = register("rum", 0, List.of(
+		new MobEffectInstance(MobEffects.NAUSEA, 12 * 20, 0),
+		new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 8 * 20, 0)
+	));
+	public static final Item WHISKEY = register("whiskey", 0, List.of(
+		new MobEffectInstance(MobEffects.NAUSEA, 16 * 20, 0),
+		new MobEffectInstance(MobEffects.WEAKNESS, 10 * 20, 0)
+	));
 
 	private DrinkItems() {}
 
@@ -41,6 +55,10 @@ public final class DrinkItems {
 			entries.accept(BEER);
 			entries.accept(WINE);
 			entries.accept(VODKA);
+			entries.accept(CIDER);
+			entries.accept(MEAD);
+			entries.accept(RUM);
+			entries.accept(WHISKEY);
 		});
 	}
 
