@@ -29,7 +29,7 @@ public final class DrinkItems {
 	));
 	public static final Item VODKA = register("vodka", 0, List.of(
 		new MobEffectInstance(MobEffects.NAUSEA, 20 * 20, 0),
-		new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20 * 20, 0),
+		new MobEffectInstance(MobEffects.SLOWNESS, 20 * 20, 0),
 		new MobEffectInstance(MobEffects.BLINDNESS, 3 * 20, 0)
 	));
 
