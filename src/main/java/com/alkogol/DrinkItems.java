@@ -40,7 +40,7 @@ public final class DrinkItems {
 	));
 	public static final Item RUM = register("rum", 0, List.of(
 		new MobEffectInstance(MobEffects.NAUSEA, 12 * 20, 0),
-		new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 8 * 20, 0)
+		new MobEffectInstance(MobEffects.SLOWNESS, 8 * 20, 0)
 	));
 	public static final Item WHISKEY = register("whiskey", 0, List.of(
 		new MobEffectInstance(MobEffects.NAUSEA, 16 * 20, 0),
