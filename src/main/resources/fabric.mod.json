@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "alkogol",
+	"version": "${version}",
+	"name": "Alkogol",
+	"description": "Adds braga, beer, wine and vodka drinkable items to a vanilla brewing stand.",
+	"authors": [
+		"arteomkalugin67-gif"
+	],
+	"contact": {
+		"homepage": "https://github.com/arteomkalugin67-gif/Alkogol",
+		"sources": "https://github.com/arteomkalugin67-gif/Alkogol"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/alkogol/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.alkogol.AlkogolMod"
+		],
+		"client": [
+			"com.alkogol.client.AlkogolModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
